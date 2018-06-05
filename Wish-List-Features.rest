@@ -14,10 +14,6 @@ TODO
 - Add circular dependencies errors
 - Add test to test circular dependencies, syntax error and runtime errors
 
-**T3: simpleeval options**
-
-- Check safety on the evaluator, expose more of its options such as (MAX_STRING)
-
 **T4: Refactor built-in features**
 
 - Rearrange current functions to be built-in functions
@@ -30,6 +26,20 @@ TODO
 
 - Allow conff to update existing config object
 - Have more converter from/to excel, xml, and JSON
+
+
+
+Done
+^^^^
+
+**T3: simpleeval options**
+
+- Check safety on the evaluator, expose more of its options such as (MAX_STRING)
+
+**T4: Refactor built-in features**
+
+- Add options to extend structure in template
+- Integrate with Jinja2, template in JSON/YAML as string or file then covert back to object
 
 **T6: Implementation for F.template**
 
@@ -74,7 +84,3 @@ TODO
     }
   }
   
-
-Done
-^^^^
-
