@@ -37,12 +37,12 @@ This special wiki page is to organise all features with format of background of 
 
 ## T6: Implementation for F.template
 
-.. code:: python
-
+```python
   p = Parse(names={'test': 1})
   p.load('file.yml')
+```
 
-.. code:: yml
+```yml
 
   # file.yml
   test_1: 1
@@ -61,6 +61,7 @@ This special wiki page is to organise all features with format of background of 
        {% for i in R.test_4.test_4_0 %}
         test_4_{{ i }}: i
        {% endfor %}
+```
 
 ```python
   # result
