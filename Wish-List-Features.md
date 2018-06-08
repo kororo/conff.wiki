@@ -8,6 +8,7 @@ This special wiki page is to organise all features with format of background of 
 - [ ] Clean up tests 
   - [ ] Use `unittest.subTest()` in longer tests. Should make test output easier to read
   - [ ] Break up large test files into smaller parts that test a single piece of functionality
+- [ ] Add documentation using Sphinx
 
 ## T1: Multi-languages and unicodes
 
